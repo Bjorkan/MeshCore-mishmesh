@@ -19,8 +19,8 @@
   // Install method tabs (landing).
   document.querySelectorAll(".pill button").forEach(function(b){
     b.addEventListener("click",function(){
-      document.querySelectorAll(".pill button").forEach(function(x){x.classList.remove("sel")});
-      b.classList.add("sel");
+      document.querySelectorAll(".pill button").forEach(function(x){x.classList.remove("sel");x.setAttribute("aria-selected","false")});
+      b.classList.add("sel");b.setAttribute("aria-selected","true");
       var t=b.dataset.tab;
       document.querySelectorAll("[data-panel]").forEach(function(p){p.hidden=(p.dataset.panel!==t)});
     });

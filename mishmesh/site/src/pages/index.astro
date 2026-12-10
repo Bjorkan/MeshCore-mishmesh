@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import StatusBar from "../components/StatusBar.astro";
+import WebFlasher from "../components/WebFlasher.astro";
 const description =
   "mishmesh - the on-device UI for MeshCore. Messaging, contacts, repeater admin and radio config on a LoRa radio's own screen. For the Seeed Wio Tracker L1 / L1 Pro, L1 E-Ink and the GAT562 30S Mesh Kit.";
 ---
@@ -63,14 +64,17 @@ const description =
 
 <section id="install"><div class="wrap">
   <span class="head">Install</span>
-  <p class="lead" style="margin-bottom:8px">mishmesh runs on the <b>Seeed Wio Tracker L1 / L1 Pro</b> (nRF52840; they're the same board, 128x64 OLED), the <b>Wio Tracker L1 E-Ink</b> (2.13", 250x122) and the <b>GAT562 30S Mesh Kit</b> (nRF52840, 128x64 OLED, with the joystick and buzzer populated). Two ways in.</p>
+  <p class="lead" style="margin-bottom:8px">mishmesh runs on the <b>Seeed Wio Tracker L1 / L1 Pro</b> (nRF52840; they're the same board, 128x64 OLED), the <b>Wio Tracker L1 E-Ink</b> (2.13", 250x122) and the <b>GAT562 30S Mesh Kit</b> (nRF52840, 128x64 OLED, with the joystick and buzzer populated). Three ways in.</p>
 
   <div class="pill" role="tablist">
-    <button class="sel" data-tab="uf2" role="tab">Drag-and-drop .uf2</button>
-    <button data-tab="src" role="tab">Build from source</button>
+    <button class="sel" data-tab="web" role="tab" aria-selected="true">Web flasher</button>
+    <button data-tab="uf2" role="tab" aria-selected="false">Drag-and-drop .uf2</button>
+    <button data-tab="src" role="tab" aria-selected="false">Build from source</button>
   </div>
 
-  <div class="steps" data-panel="uf2">
+  <WebFlasher />
+
+  <div class="steps" data-panel="uf2" hidden>
     <div class="step"><span class="n"></span><div>
       <h3>Grab the firmware</h3>
       <p>Download the latest <a href="#" data-releases>.uf2 from Releases</a>. Pick <b>WioTrackerL1_</b> for the OLED board, <b>WioTrackerL1Eink_</b> for the e-ink one or <b>GAT562_30S_Mesh_Kit_</b> for the GAT562, then <b>_ble_</b> for the Bluetooth companion build or <b>_usb_</b> for serial.</p>

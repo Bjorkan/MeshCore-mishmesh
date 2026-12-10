@@ -1,0 +1,469 @@
+[
+  {
+    "version": "v1.7.0",
+    "tag": "mishmesh-v1.7.0",
+    "notes": "\n**Now built on meshcore v1.18.0** (was v1.17.1)\n\n- GAT562 30S Mesh Kit: Transmit power now shows the real output behind the amplifier, and the chip setting stops at 15, where the output already reaches 30 dBm (#37).\n- Fix: the GAT562 30S could sit at the boot screen for minutes when many direct messages were never acknowledged (#38).\n- Fix: on boards without the extra flash chip (GAT562 30S), message history could fill the storage and contacts could be lost. History now leaves room for them.\n- Fix: the quick replies picker looked frozen when no quick replies were saved.\n\n\n\n**Full Changelog**: https://github.com/burakcan/MeshCore-mishmesh/compare/mishmesh-v1.6.1...mishmesh-v1.7.0",
+    "files": [
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "digest": "sha256:4574ddbade29d68d03c4de94be1028cd98d7a8c09272782b81e6e2a25b34b332",
+        "size": 1306112,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "digest": "sha256:3eec99e5bb39360b90e4699586472fe584d0c173a03b6d258b74b1f6bf492154",
+        "size": 653654,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "digest": "sha256:40cc7662e7d1ab1602efc4fb59565f39846aab21baf963470fd392f793f8b4fc",
+        "size": 1294336,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "digest": "sha256:e77451bf68b2c663b77c4f211f6e5550bac1a198a79922ed1abe98f6626b6769",
+        "size": 647919,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "usb",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "digest": "sha256:e58d0581683922a83a487e40b361f5b0abf05851490a8148bd603d2918237226",
+        "size": 1257472,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "digest": "sha256:b0cb6c70a0ce60b0fe44acfbb4460f49ff563e30aca09982354409b8a977a895",
+        "size": 629375,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "digest": "sha256:8475e872eda1d387b95a46209db89b9f3e09d4ef981ad703047214998d0889e0",
+        "size": 1245696,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "digest": "sha256:d027ddea1d70ed920c4befa016881db0707b5d4c50a77d31faf6ab2a5157c9a8",
+        "size": 623631,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "digest": "sha256:d326241c6e00a30041eb7bfa93f849303a39397b3ec6d5570389bf4dda15a475",
+        "size": 1251328,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "digest": "sha256:c468a7baff4fbe70948a4f3313ca76e1de62dad7b01f286e2d339192bd7a3d88",
+        "size": 626215,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.uf2",
+        "digest": "sha256:c1247b388a04a440841770753d1c96aaebfe41efa0d65d01b81e3ab4dcba47d6",
+        "size": 1239552,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.7.0/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.7.0_mc-v1.18.0-1809e67.zip",
+        "digest": "sha256:ef2df0d937e27779ab2968a8c523cac74b04b8092cee73324f2348cbf801f7c7",
+        "size": 620438,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "flash"
+      }
+    ]
+  },
+  {
+    "version": "v1.6.1",
+    "tag": "mishmesh-v1.6.1",
+    "notes": "\n- Fix: GPS is no longer missing on the GAT562 30S Mesh Kit (#36).\n\n\n\n**Full Changelog**: https://github.com/burakcan/MeshCore-mishmesh/compare/mishmesh-v1.6.0...mishmesh-v1.6.1",
+    "files": [
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "digest": "sha256:67fe9b533b73e1f2a95e99039bbd1ce4600b008ea6d089cfd639bd7b840b1530",
+        "size": 1398784,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "digest": "sha256:7d193468e0c02a77b620fc1afe198d832952817fc3eaf65bf1c220a342e9d7c9",
+        "size": 700030,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "digest": "sha256:e5f55aad346d8b147ed6ed74966c62b770e138e9d069f3167d3e836504837b6c",
+        "size": 1387008,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "digest": "sha256:4c48217524f15442eb47c1eb5f006d6574981fcb9f17d27386d781122db820d4",
+        "size": 694279,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "usb",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "digest": "sha256:2d11f36a3f77579079db3b490d6aea27d861459d9d5c85a1479cc3e811b2bf38",
+        "size": 1340416,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "digest": "sha256:1df103a69a4966adef12fac86949c38888599535eafc41401d2112fe24321244",
+        "size": 670843,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "digest": "sha256:4d5ed254979f7d1741266c9d8a7113606b546032c4ee7f7794aadfd07a5478ce",
+        "size": 1328640,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "digest": "sha256:dbe58c51f66beb0c4cc6fc370bc554d595509016b364d7055eedf4424ff13d99",
+        "size": 665115,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "digest": "sha256:3de6c88b74ff3ccfc2d6c746562b35101a115781eeca6c25f7aad7b873ce59b3",
+        "size": 1337856,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "digest": "sha256:bcc72e8a75338ebd3e219cdc1064fb3b89b4c6634382f1d42dacfa82362380a1",
+        "size": 669578,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.uf2",
+        "digest": "sha256:84f0ab22421fff53111ec4340a740cae0c47791817faa90b601e134cfca98742",
+        "size": 1326080,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.1/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.1_mc-v1.17.1-95eb491.zip",
+        "digest": "sha256:e915a42b5b51b50da6bea29dd724236efb05787763623a10720e6984287d9bcd",
+        "size": 663787,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "flash"
+      }
+    ]
+  },
+  {
+    "version": "v1.6.0",
+    "tag": "mishmesh-v1.6.0",
+    "notes": "\n- GAT562 30S Mesh Kit support (128x64 OLED, joystick, buzzer). Thanks to @anieto.\n- Hex keypad for private channel keys: only 0-9 and A-F, on a 4x5 grid (#34).\n- Curly quotes, dashes, the ellipsis and bullets sent from phones now render instead of showing as blocks (#32).\n- Russian keyboard: Ё moved to the end of the ДЕЖЗ key, so three taps give Ж as the label suggests (#21).\n- Fix: message signing from the phone (MeshMapper, web portal) failing with ERR 4 after the radio had been up a while (#28). Thanks to @jram0421.\n- Fix: typing at a field's length limit could push the cursor past the end of the text.\n\n\n\n## What's Changed\n* Add mishmesh companion radio envs for GAT562 30S Mesh Kit by @anieto in https://github.com/burakcan/MeshCore-mishmesh/pull/23\n* Decrease offline message queue to 128 to free up 20KB in RAM on Wio L1 devices. by @jram0421 in https://github.com/burakcan/MeshCore-mishmesh/pull/31\n\n## New Contributors\n* @anieto made their first contribution in https://github.com/burakcan/MeshCore-mishmesh/pull/23\n* @jram0421 made their first contribution in https://github.com/burakcan/MeshCore-mishmesh/pull/31\n\n**Full Changelog**: https://github.com/burakcan/MeshCore-mishmesh/compare/mishmesh-v1.5.0...mishmesh-v1.6.0",
+    "files": [
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "digest": "sha256:ac008240d167eb1e119f8a9558ddd3ad3a601bbfe1e7f02b11f652927eafff55",
+        "size": 1324544,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/GAT562_30S_Mesh_Kit_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "digest": "sha256:d2290aebb96d5852c69c96e66a6faf285c1373516359a8f85f5cf45a4851eed8",
+        "size": 662975,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "digest": "sha256:adb29bfea48d12fe3f3250cbbeb9e5a2441d9aeda60c647ef141a3a5c00d5655",
+        "size": 1313792,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/GAT562_30S_Mesh_Kit_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "digest": "sha256:0da520c6b66de18342e192c2e5d2b7e4e3157f85bac2e70c49e72f07eead179f",
+        "size": 657471,
+        "board": "GAT562_30S_Mesh_Kit",
+        "mode": "usb",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "digest": "sha256:06935797a97f24c9f9f9614b8a12a534ec809248fa2a1610b2b37129b45bb9ee",
+        "size": 1340416,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "digest": "sha256:794f5c7514b1da1f057b37980cb97e7da6a5eb3f1ba95fbc385494f71910d523",
+        "size": 670843,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "digest": "sha256:f03267a38f77daf46dc45b25564d579d995a703f03a8671406146c8343356027",
+        "size": 1328640,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "digest": "sha256:8952a711fc6d1c59d71c42b1ceb357c5d81f5f90ddfaf3a2961a56e977fa45f3",
+        "size": 665115,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "digest": "sha256:8d95bd3685566d529228e98e850a58cd7fdc05d8495553832cee1b2af2e105ad",
+        "size": 1337856,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "digest": "sha256:a2bdf4cf1c9bf5199a2ba63cea9ef5960cda83ade8ab29edc32c1236fe32c90a",
+        "size": 669579,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.uf2",
+        "digest": "sha256:7fb4a313fab66d4d49ef3e5d7bfd2275398400835714dd92e9750f0389409173",
+        "size": 1326080,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.6.0/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.6.0_mc-v1.17.1-6bd0dfd.zip",
+        "digest": "sha256:eb77391c46f0aa8cb7faae5bde5799915f34aa9dee5c04450c4addb72068bb29",
+        "size": 663787,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "flash"
+      }
+    ]
+  },
+  {
+    "version": "v1.5.0",
+    "tag": "mishmesh-v1.5.0",
+    "notes": "<img width=\"600\" alt=\"telegram-cloud-photo-size-4-5836769760115363901-y\" src=\"https://github.com/user-attachments/assets/1a14af4f-a568-495c-b5da-2313ffd328c3\" />\r\n\r\n- E-ink support - the Wio Tracker L1 E-Ink is now a build target.\r\n- Portrait orientation and a Large interface size on the e-ink panel.\r\n- New Display settings group; screen sleep and brightness moved there from Home.\r\n- A single Back at the home screen sleeps the display; three in quick succession still lock it.\r\n- Sleep screen on e-ink: leave a clock or the logo on the panel while it sleeps.\r\n- Return to home when the screen has been asleep a while, configurable.\r\n- Fix: onboarding not triggering on a new device.\r\n\r\n\r\n\r\n## What's Changed\r\n* Improve rendering quality on e-paper displays by @ViezeVingertjes in https://github.com/burakcan/MeshCore-mishmesh/pull/3\r\n\r\n## New Contributors\r\n* @ViezeVingertjes made their first contribution in https://github.com/burakcan/MeshCore-mishmesh/pull/3\r\n\r\n**Full Changelog**: https://github.com/burakcan/MeshCore-mishmesh/compare/mishmesh-v1.4.0...mishmesh-v1.5.0",
+    "files": [
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "digest": "sha256:f38fc848923001f50e7202f9f158700a9bc9ccc58dd6ba240c8247c56890764a",
+        "size": 1336832,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1Eink_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "digest": "sha256:647b7ddf4f1d762fc6a117cc3632bde4a4345a3c543ad708dccd657685fa4ec6",
+        "size": 669194,
+        "board": "WioTrackerL1Eink",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "digest": "sha256:9c8b186c7d78d207dbde0afd2ec6f9b5b2be8bf6a185fba27e855964066df462",
+        "size": 1325568,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1Eink_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "digest": "sha256:d57ef499a6c222d6014adc5172014eccdbcd1f0d47835610b4ff7b6e6ba55198",
+        "size": 663467,
+        "board": "WioTrackerL1Eink",
+        "mode": "usb",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "digest": "sha256:696481f510303160534c1ecb19d6e502aaead7d3fa50ee460d60f7629833fa7a",
+        "size": 1334272,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "digest": "sha256:e874412d0738f74f0a2717fab7d6cc0452ec9e9074ae953153e4c89676810206",
+        "size": 667931,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.uf2",
+        "digest": "sha256:2e9372151cac989d3b56da3b107393b07445a91be688154a4a72a655731c5680",
+        "size": 1323008,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.5.0/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.5.0_mc-v1.17.1-ff6b8bd.zip",
+        "digest": "sha256:647ee99c38fcf74b708d2db32fbaa4dc81c41be246bbdd807a8aab7616a13dcb",
+        "size": 662155,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "flash"
+      }
+    ]
+  },
+  {
+    "version": "v1.4.1",
+    "tag": "mishmesh-v1.4.1",
+    "notes": "\n- Fix: messages could go missing from a chat in some cases.\n- Affected devices repair themselves on the next boot after update.\n\n\n\n**Full Changelog**: https://github.com/burakcan/MeshCore-mishmesh/compare/mishmesh-v1.4.0...mishmesh-v1.4.1",
+    "files": [
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.4.1/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.uf2",
+        "digest": "sha256:3a6f721206831f6c5064a0e7cb14c3d9fe6c4688fc8d0f4951693f09e8242b40",
+        "size": 1304576,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.4.1/WioTrackerL1_companion_radio_ble_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.zip",
+        "digest": "sha256:6a3d9cda3044f969ffbd9bc887bdd3f7b3aa5ff94765d9aba0ca86a629829022",
+        "size": 652971,
+        "board": "WioTrackerL1",
+        "mode": "ble",
+        "type": "flash"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.uf2",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.4.1/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.uf2",
+        "digest": "sha256:eb6da5cfb3423027cb06464e665574673efba918ab759125ee7e63c64502b206",
+        "size": 1293312,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "download"
+      },
+      {
+        "name": "WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.zip",
+        "url": "https://github.com/burakcan/MeshCore-mishmesh/releases/download/mishmesh-v1.4.1/WioTrackerL1_companion_radio_usb_mishmesh_mm-v1.4.1_mc-v1.17.1-d66401c.zip",
+        "digest": "sha256:c26645cd18bc80186590d36f6bac6dde4e0bd0788c996b3c45552a196172360b",
+        "size": 647435,
+        "board": "WioTrackerL1",
+        "mode": "usb",
+        "type": "flash"
+      }
+    ]
+  }
+]

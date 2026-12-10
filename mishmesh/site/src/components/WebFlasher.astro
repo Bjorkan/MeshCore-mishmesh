@@ -1,0 +1,79 @@
+---
+const boards = [
+  { id: "WioTrackerL1", name: "Wio Tracker L1 / L1 Pro", detail: "128x64 OLED" },
+  { id: "WioTrackerL1Eink", name: "Wio Tracker L1 E-Ink", detail: "250x122 E-Ink" },
+  { id: "GAT562_30S_Mesh_Kit", name: "GAT562 30S Mesh Kit", detail: "128x64 OLED, joystick" },
+];
+---
+<div class="steps" data-panel="web" id="web-flasher">
+  <noscript><div class="note">JavaScript is required for browser flashing. <a href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download a UF2 from Releases</a> and double-tap reset to install it manually.</div></noscript>
+  <div class="step"><span class="n"></span><div class="flash-fields">
+    <h3>Choose your board</h3>
+    <div class="menu" role="group" aria-label="Board">
+      {boards.map((board, i) => <button type="button" class:list={["item", {on: i === 0}]} data-board={board.id} aria-pressed={i === 0 ? "true" : "false"}>
+        <span class="b4" aria-hidden="true"></span><span class="t">{board.name}<small>{board.detail}</small></span><span class="m" aria-hidden="true">&gt;</span>
+      </button>)}
+    </div>
+  </div></div>
+  <div class="step"><span class="n"></span><div class="flash-fields">
+    <h3>Choose companion connection</h3>
+    <div class="menu" role="group" aria-label="Companion connection">
+      <button type="button" class="item on" data-mode="ble" aria-pressed="true"><span class="b4" aria-hidden="true"></span><span class="t">Bluetooth<small>Phone companion app</small></span></button>
+      <button type="button" class="item" data-mode="usb" aria-pressed="false"><span class="b4" aria-hidden="true"></span><span class="t">USB serial<small>Wired companion client</small></span></button>
+    </div>
+    <p>Both builds include the on-device UI. Flashing uses a USB cable in either case.</p>
+  </div></div>
+  <div class="step"><span class="n"></span><div class="flash-fields">
+    <h3><label for="flash-version">Choose firmware version</label></h3>
+    <select id="flash-version" disabled><option>Loading releases...</option></select>
+    <p id="flash-base"></p>
+    <details id="flash-notes" hidden><summary>Release notes</summary><p id="flash-changelog"></p></details>
+    <p><a id="flash-release" href="https://github.com/burakcan/MeshCore-mishmesh/releases">Official releases</a></p>
+  </div></div>
+  <div class="step"><span class="n"></span><div class="flash-fields">
+    <h3>Enter the bootloader</h3>
+    <p>Connect the board using a USB data cable. Double-tap reset or use the button below, then choose the bootloader serial port when flashing.</p>
+    <div class="flash-actions"><button type="button" class="btn" id="flash-dfu" disabled>Enter DFU</button></div>
+    <p id="flash-browser"></p>
+  </div></div>
+  <div class="step"><span class="n"></span><div class="flash-fields">
+    <h3>Install firmware</h3>
+    <p>Back up your node identity and settings first. Make sure the board and connection type above are correct.</p>
+    <div class="flash-actions">
+      <button type="button" class="btn solid" id="flash-start" disabled>Flash firmware</button>
+      <a class="btn" id="flash-uf2" href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download UF2</a>
+      <a class="btn" id="flash-zip" href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download ZIP</a>
+    </div>
+    <div class="note">
+      <b>Local ZIP:</b> If the browser cannot fetch the firmware, download the ZIP above and choose it here. It is checked against the selected release's SHA-256 before flashing.
+      <input type="file" id="flash-local" accept=".zip,application/zip" disabled aria-label="Official firmware ZIP" />
+    </div>
+    <progress id="flash-progress" max="100" value="0" aria-label="Firmware flashing progress"></progress>
+    <p id="flash-status" role="status" aria-live="polite">Loading release catalog...</p>
+    <div class="note">Do not disconnect during flashing. For a board that cannot enter serial DFU, use the drag-and-drop UF2 method.</div>
+  </div></div>
+</div>
+<script src="flasher/install.js" type="module" is:inline></script>
+<style>
+  /* Use the landing page's existing menu, step, button and note styles. */
+  .flash-fields{min-width:0}
+  button.item{font-family:inherit;text-align:left;width:100%;border:0;border-bottom:2px solid var(--line);border-radius:0;color:var(--ink);background:var(--bg);cursor:pointer}
+  button.item:last-child{border-bottom:0}
+  button.item.on{background:var(--sel-bg);color:var(--sel-ink)}
+  button.item:disabled,.btn:disabled{opacity:.55;cursor:not-allowed}
+  .flash-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+  select,input[type=file]{font:inherit;font-size:20px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:0;max-width:100%;padding:6px 10px}
+  select{min-width:min(100%,200px)}
+  input[type=file]{display:block;width:100%;margin-top:10px}
+  input::file-selector-button{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:0;cursor:pointer}
+  :is(button,a,select,input):focus-visible{outline:2px dashed var(--ink);outline-offset:3px}
+  details{margin:8px 0;color:var(--dim);font-size:20px}
+  summary{cursor:pointer}
+  #flash-changelog{white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto}
+  progress{appearance:none;display:block;width:100%;height:14px;border:2px solid var(--line);background:var(--bg);margin:14px 0 6px;border-radius:0}
+  progress::-webkit-progress-bar{background:var(--bg)}
+  progress::-webkit-progress-value{background:var(--ink)}
+  progress::-moz-progress-bar{background:var(--ink)}
+  #flash-status{overflow-wrap:anywhere}
+  @media(max-width:480px){button.item{font-size:20px;padding:10px 8px;gap:8px}.flash-actions .btn{font-size:20px;padding:8px 12px}}
+</style>
