@@ -1,9 +1,9 @@
 import {availableVersions} from './catalog.js';
-import {fetchFirmware,verifyFirmware} from './firmware.js';
+import {fetchFirmware} from './firmware.js';
 const root=document.querySelector('#web-flasher');
 const $=id=>root.querySelector('#flash-'+id);
 const boardButtons=[...root.querySelectorAll('[data-board]')],modeButtons=[...root.querySelectorAll('[data-mode]')];
-const version=$('version'),local=$('local'),start=$('start'),dfu=$('dfu'),progress=$('progress');
+const version=$('version'),start=$('start'),dfu=$('dfu'),progress=$('progress');
 let board='WioTrackerL1',mode='ble',releases=[],runtime={},choices=[],busy=false;
 const supported=Boolean(window.isSecureContext&&navigator.serial&&crypto.subtle);
 const message=text=>{$('status').textContent=text;};
@@ -11,14 +11,14 @@ $('browser').textContent=supported?'Web Serial is available.':'Use desktop Chrom
 function selected(){return choices.find(r=>r.version===version.value);}
 function controls(){
   for(const b of [...boardButtons,...modeButtons])b.disabled=busy;
-  version.disabled=busy||!choices.length;local.disabled=busy||!selected();
+  version.disabled=busy||!choices.length;
   start.disabled=busy||!supported||!selected();dfu.disabled=busy||!supported;
 }
 function choose(buttons,key,value){
   for(const b of buttons){const on=b.dataset[key]===value;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));}
 }
 function display(){
-  const r=selected();local.value='';$('local-fallback').hidden=true;progress.value=0;
+  const r=selected();progress.value=0;
   $('base').textContent=r?'MeshCore base: '+(r.zip.name.match(/_mc-(v[\d.]+)-/)?.[1]??'Unknown'):'';
   $('notes').hidden=!r?.notes;$('changelog').textContent=r?.notes??'';
   $('release').href=r?'https://github.com/burakcan/MeshCore-mishmesh/releases/tag/'+r.tag:'https://github.com/burakcan/MeshCore-mishmesh/releases';
@@ -34,7 +34,6 @@ function update(){
 boardButtons.forEach(b=>b.addEventListener('click',()=>{if(busy)return;board=b.dataset.board;choose(boardButtons,'board',board);update();}));
 modeButtons.forEach(b=>b.addEventListener('click',()=>{if(busy)return;mode=b.dataset.mode;choose(modeButtons,'mode',mode);update();}));
 version.addEventListener('change',display);
-local.addEventListener('change',()=>message(local.files[0]?'ZIP selected.':'No local ZIP selected.'));
 async function run(fn){
   if(busy)return;busy=true;controls();
   const prevent=e=>{e.preventDefault();e.returnValue='';};
@@ -48,14 +47,12 @@ dfu.addEventListener('click',()=>run(async()=>{
   message('Choose the newly enumerated bootloader serial port when flashing.');
 }));
 start.addEventListener('click',()=>{
-  const r=selected(),file=local.files[0];if(!r||!supported||busy)return;
+  const r=selected();if(!r||!supported||busy)return;
   run(async()=>{
     // requestPort must be called within the click's user activation.
     const port=await navigator.serial.requestPort();
     message('Downloading and verifying official firmware...');progress.value=0;
-    let blob;
-    try{blob=file?await verifyFirmware(file,r.zip):await fetchFirmware(runtime,r.zip);}
-    catch(e){if(e.code==='FIRMWARE_UNAVAILABLE')$('local-fallback').hidden=false;throw e;}
+    const blob=await fetchFirmware(runtime,r.zip);
     const {Dfu}=await import('./dfu.js');
     message('Flashing '+r.version+' — do not disconnect.');
     const device=new Dfu(port);

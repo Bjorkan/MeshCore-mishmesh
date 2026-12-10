@@ -13,7 +13,7 @@ try{
     await page.evaluate(()=>document.fonts.ready);
     assert.ok(await page.locator('#web-flasher').isVisible());
     assert.ok(await page.locator('#flash-version option').count()<=5);
-    assert.equal(await page.locator('#flash-local-fallback').isVisible(),false);
+    assert.equal(await page.locator('#web-flasher input[type=file]').count(),0);
     for(const theme of ['dark','light']){
       await page.evaluate(t=>document.documentElement.setAttribute('data-theme',t),theme);
       const styles=await page.evaluate(()=>{

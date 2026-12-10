@@ -44,10 +44,6 @@ const boards = [
       <a class="btn" id="flash-uf2" href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download UF2</a>
       <a class="btn" id="flash-zip" href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download ZIP</a>
     </div>
-    <div id="flash-local-fallback" class="note" hidden>
-      <label for="flash-local">Select downloaded ZIP</label>
-      <input type="file" id="flash-local" accept=".zip,application/zip" disabled />
-    </div>
     <progress id="flash-progress" max="100" value="0" aria-label="Firmware flashing progress"></progress>
     <p id="flash-status" role="status" aria-live="polite">Loading release catalog...</p>
     <div class="note">Do not disconnect during flashing. If serial DFU is unavailable, download the UF2, double-tap reset and copy it to the BOOT drive.</div>
@@ -77,10 +73,9 @@ const boards = [
   button.item.on{background:var(--sel-bg);color:var(--sel-ink)}
   button.item:disabled,.btn:disabled{opacity:.55;cursor:not-allowed}
   .flash-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
-  select,input[type=file]{font:inherit;font-size:20px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:0;max-width:100%;padding:6px 10px}
+  select{font:inherit;font-size:20px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:0;max-width:100%;padding:6px 10px}
   select{min-width:min(100%,200px)}
-  input[type=file]{display:block;width:100%;margin-top:10px}
-  input::file-selector-button{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:0;cursor:pointer}
+
   :is(button,a,select,input):focus-visible{outline:2px dashed var(--ink);outline-offset:3px}
   details{margin:8px 0;color:var(--dim);font-size:20px}
   summary{cursor:pointer}

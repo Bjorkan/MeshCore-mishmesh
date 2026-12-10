@@ -14,5 +14,5 @@ export async function fetchFirmware(config,file){
     catch{continue;}
     return verifyFirmware(blob,file);
   }
-  throw Object.assign(new Error('Download failed. Download the ZIP, select it below and try again.'),{code:'FIRMWARE_UNAVAILABLE'});
+  throw new Error('Download failed. Try again or install using UF2.');
 }
