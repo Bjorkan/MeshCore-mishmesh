@@ -64,47 +64,7 @@ const description =
 
 <section id="install"><div class="wrap">
   <span class="head">Install</span>
-  <p class="lead" style="margin-bottom:8px">mishmesh runs on the <b>Seeed Wio Tracker L1 / L1 Pro</b> (nRF52840; they're the same board, 128x64 OLED), the <b>Wio Tracker L1 E-Ink</b> (2.13", 250x122) and the <b>GAT562 30S Mesh Kit</b> (nRF52840, 128x64 OLED, with the joystick and buzzer populated). Three ways in.</p>
-
-  <div class="pill" role="tablist">
-    <button class="sel" data-tab="web" role="tab" aria-selected="true">Web flasher</button>
-    <button data-tab="uf2" role="tab" aria-selected="false">Drag-and-drop .uf2</button>
-    <button data-tab="src" role="tab" aria-selected="false">Build from source</button>
-  </div>
-
   <WebFlasher />
-
-  <div class="steps" data-panel="uf2" hidden>
-    <div class="step"><span class="n"></span><div>
-      <h3>Grab the firmware</h3>
-      <p>Download the latest <a href="#" data-releases>.uf2 from Releases</a>. Pick <b>WioTrackerL1_</b> for the OLED board, <b>WioTrackerL1Eink_</b> for the e-ink one or <b>GAT562_30S_Mesh_Kit_</b> for the GAT562, then <b>_ble_</b> for the Bluetooth companion build or <b>_usb_</b> for serial.</p>
-    </div></div>
-    <div class="step"><span class="n"></span><div>
-      <h3>Enter the bootloader</h3>
-      <p>Double-tap the reset button. A USB drive named <b>...BOOT</b> appears - that's the nRF52 bootloader.</p>
-    </div></div>
-    <div class="step"><span class="n"></span><div>
-      <h3>Drop it on</h3>
-      <p>Copy the .uf2 onto the BOOT drive. The board reboots into mishmesh. First boot runs a short setup wizard: name, region, time.</p>
-    </div></div>
-  </div>
-
-  <div class="steps" data-panel="src" hidden>
-    <div class="step"><span class="n"></span><div>
-      <h3>Build it</h3>
-      <p>From a PlatformIO checkout of the repo. FIRMWARE_VERSION (the MeshCore base) is optional for mishmesh builds.</p>
-      <pre><button class="copy">copy</button><code><span class="c"># optional: pin the meshcore base it reports</span>
-export FIRMWARE_VERSION=v1.18.0
-sh build.sh build-firmware WioTrackerL1_companion_radio_usb_mishmesh</code></pre>
-      <p style="margin-top:8px">On the e-ink board swap <b>WioTrackerL1_</b> for <b>WioTrackerL1Eink_</b>, on the GAT562 for <b>GAT562_30S_Mesh_Kit_</b>.</p>
-    </div></div>
-    <div class="step"><span class="n"></span><div>
-      <h3>Flash it</h3>
-      <p>Upload over USB - nrfutil does a 1200-baud touch to drop the board into DFU, no manual reset needed. Swap <b>usb</b> for <b>ble</b> for the Bluetooth build, and <b>WioTrackerL1_</b> for <b>WioTrackerL1Eink_</b> on the e-ink board or <b>GAT562_30S_Mesh_Kit_</b> on the GAT562.</p>
-      <pre><button class="copy">copy</button><code>pio run -e WioTrackerL1_companion_radio_usb_mishmesh -t upload</code></pre>
-    </div></div>
-    <div class="note"><b>Heads up:</b> a bricked or empty board won't enumerate a serial port - use the double-tap + .uf2 method above instead. Full build notes live in the <a href="#" data-repo>repo README</a>.</div>
-  </div>
 </div></section>
 </main>
 

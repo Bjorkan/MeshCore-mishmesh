@@ -5,7 +5,7 @@ const boards = [
   { id: "GAT562_30S_Mesh_Kit", name: "GAT562 30S Mesh Kit", detail: "128x64 OLED, joystick" },
 ];
 ---
-<div class="steps" data-panel="web" id="web-flasher">
+<div class="steps" id="web-flasher">
   <noscript><div class="note">JavaScript is required for browser flashing. <a href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download a UF2 from Releases</a> and double-tap reset to install it manually.</div></noscript>
   <div class="step"><span class="n"></span><div class="flash-fields">
     <h3>Choose your board</h3>
@@ -50,20 +50,20 @@ const boards = [
     </div>
     <progress id="flash-progress" max="100" value="0" aria-label="Firmware flashing progress"></progress>
     <p id="flash-status" role="status" aria-live="polite">Loading release catalog...</p>
-    <div class="note">Do not disconnect during flashing. For a board that cannot enter serial DFU, use the drag-and-drop UF2 method.</div>
+    <div class="note">Do not disconnect during flashing. If serial DFU is unavailable, download the UF2, double-tap reset and copy it to the BOOT drive.</div>
   </div></div>
 </div>
 <script src="flasher/install.js" type="module" is:inline></script>
 <style>
   /* Use the landing page's existing menu, step, button and note styles. */
-  :global(#install .pill){flex-wrap:wrap;max-width:100%}
+
   :global(#install .step){grid-template-columns:44px minmax(0,1fr)}
   :global(#install .step > div){min-width:0;overflow-wrap:anywhere}
   .flash-fields{min-width:0}
   .item .t{min-width:0;overflow-wrap:anywhere}
   .flash-actions .btn{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
   .note{min-width:0}
-  :global(#install .pill button){min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
   @media(max-width:480px){
     :global(#install .step){grid-template-columns:28px minmax(0,1fr);gap:10px}
     :global(.hero .in){grid-template-columns:minmax(0,1fr)}

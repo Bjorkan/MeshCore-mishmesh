@@ -27,9 +27,9 @@ try{
     await page.locator('[data-board="GAT562_30S_Mesh_Kit"]').click();
     await page.locator('[data-mode="usb"]').click();
     assert.match(await page.locator('#flash-zip').getAttribute('href'),/GAT562_30S_Mesh_Kit_companion_radio_usb/);
-    await page.locator('[data-tab="uf2"]').click();assert.ok(await page.locator('[data-panel="uf2"]').isVisible());
-    await page.locator('[data-tab="src"]').click();assert.ok(await page.locator('[data-panel="src"]').isVisible());
-    await page.locator('[data-tab="web"]').click();assert.ok(await page.locator('#web-flasher').isVisible());
+    assert.equal(await page.locator('#install [role="tablist"]').count(),0);
+    assert.equal(await page.locator('#install > .wrap > .lead').count(),0);
+    assert.ok(await page.locator('#web-flasher').isVisible());
     assert.deepEqual(errors,[]);await page.close();
   }
 }finally{await browser.close();}
