@@ -29,7 +29,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Pin a runner supported by the browser test's Playwright version.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: mishmesh/site
