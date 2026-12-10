@@ -14,5 +14,5 @@ export async function fetchFirmware(config,file){
     catch{continue;}
     return verifyFirmware(blob,file);
   }
-  throw Error('Firmware download blocked or unavailable. Download the original ZIP, select it under Local ZIP, then try again. No firmware has been written.');
+  throw Object.assign(new Error('Download failed. Download the ZIP, select it below and try again.'),{code:'FIRMWARE_UNAVAILABLE'});
 }

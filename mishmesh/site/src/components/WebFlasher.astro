@@ -44,9 +44,9 @@ const boards = [
       <a class="btn" id="flash-uf2" href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download UF2</a>
       <a class="btn" id="flash-zip" href="https://github.com/burakcan/MeshCore-mishmesh/releases">Download ZIP</a>
     </div>
-    <div class="note">
-      <b>Local ZIP:</b> If the browser cannot fetch the firmware, download the ZIP above and choose it here. It is checked against the selected release's SHA-256 before flashing.
-      <input type="file" id="flash-local" accept=".zip,application/zip" disabled aria-label="Official firmware ZIP" />
+    <div id="flash-local-fallback" class="note" hidden>
+      <label for="flash-local">Select downloaded ZIP</label>
+      <input type="file" id="flash-local" accept=".zip,application/zip" disabled />
     </div>
     <progress id="flash-progress" max="100" value="0" aria-label="Firmware flashing progress"></progress>
     <p id="flash-status" role="status" aria-live="polite">Loading release catalog...</p>

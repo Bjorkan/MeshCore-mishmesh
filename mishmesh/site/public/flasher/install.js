@@ -18,12 +18,12 @@ function choose(buttons,key,value){
   for(const b of buttons){const on=b.dataset[key]===value;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));}
 }
 function display(){
-  const r=selected();local.value='';progress.value=0;
+  const r=selected();local.value='';$('local-fallback').hidden=true;progress.value=0;
   $('base').textContent=r?'MeshCore base: '+(r.zip.name.match(/_mc-(v[\d.]+)-/)?.[1]??'Unknown'):'';
   $('notes').hidden=!r?.notes;$('changelog').textContent=r?.notes??'';
   $('release').href=r?'https://github.com/burakcan/MeshCore-mishmesh/releases/tag/'+r.tag:'https://github.com/burakcan/MeshCore-mishmesh/releases';
   for(const [id,file] of [['zip',r?.zip],['uf2',r?.uf2]]){const link=$(id);link.href=file?.url??'https://github.com/burakcan/MeshCore-mishmesh/releases';}
-  message(r?'Ready. '+(!runtime.proxyUrl?'If direct download is blocked, use Local ZIP.':'Choose the bootloader port to flash.'):'No matching release available.');controls();
+  message(r?'Ready.':'No matching release available.');controls();
 }
 function update(){
   const previous=version.value;choices=availableVersions(releases,board,mode);
@@ -34,7 +34,7 @@ function update(){
 boardButtons.forEach(b=>b.addEventListener('click',()=>{if(busy)return;board=b.dataset.board;choose(boardButtons,'board',board);update();}));
 modeButtons.forEach(b=>b.addEventListener('click',()=>{if(busy)return;mode=b.dataset.mode;choose(modeButtons,'mode',mode);update();}));
 version.addEventListener('change',display);
-local.addEventListener('change',()=>message(local.files[0]?'Local ZIP selected. It will be verified before flashing.':'No local ZIP selected.'));
+local.addEventListener('change',()=>message(local.files[0]?'ZIP selected.':'No local ZIP selected.'));
 async function run(fn){
   if(busy)return;busy=true;controls();
   const prevent=e=>{e.preventDefault();e.returnValue='';};
@@ -53,7 +53,9 @@ start.addEventListener('click',()=>{
     // requestPort must be called within the click's user activation.
     const port=await navigator.serial.requestPort();
     message('Downloading and verifying official firmware...');progress.value=0;
-    const blob=file?await verifyFirmware(file,r.zip):await fetchFirmware(runtime,r.zip);
+    let blob;
+    try{blob=file?await verifyFirmware(file,r.zip):await fetchFirmware(runtime,r.zip);}
+    catch(e){if(e.code==='FIRMWARE_UNAVAILABLE')$('local-fallback').hidden=false;throw e;}
     const {Dfu}=await import('./dfu.js');
     message('Flashing '+r.version+' — do not disconnect.');
     const device=new Dfu(port);
