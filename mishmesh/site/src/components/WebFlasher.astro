@@ -57,7 +57,21 @@ const boards = [
 <style>
   /* Use the landing page's existing menu, step, button and note styles. */
   :global(#install .pill){flex-wrap:wrap;max-width:100%}
+  :global(#install .step){grid-template-columns:44px minmax(0,1fr)}
+  :global(#install .step > div){min-width:0;overflow-wrap:anywhere}
   .flash-fields{min-width:0}
+  .item .t{min-width:0;overflow-wrap:anywhere}
+  .flash-actions .btn{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  .note{min-width:0}
+  :global(#install .pill button){min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  @media(max-width:480px){
+    :global(#install .step){grid-template-columns:28px minmax(0,1fr);gap:10px}
+    :global(.hero .in){grid-template-columns:minmax(0,1fr)}
+    :global(.hero h1){font-size:clamp(32px,12vw,56px)}
+    :global(.hero .in > div){min-width:0}
+    :global(#apps .item .t){min-width:0;overflow-wrap:anywhere}
+    :global(.bar .in){gap:10px}
+  }
   button.item{font-family:inherit;text-align:left;width:100%;border:0;border-bottom:2px solid var(--line);border-radius:0;color:var(--ink);background:var(--bg);cursor:pointer}
   button.item:last-child{border-bottom:0}
   button.item.on{background:var(--sel-bg);color:var(--sel-ink)}

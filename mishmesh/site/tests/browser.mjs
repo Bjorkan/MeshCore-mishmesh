@@ -18,10 +18,11 @@ try{
       const styles=await page.evaluate(()=>{
         const original=document.querySelector('#apps .item'),item=document.querySelector('#web-flasher .item'),oldBtn=document.querySelector('.hero .btn'),btn=document.querySelector('#flash-start');
         const a=getComputedStyle(original),b=getComputedStyle(item),c=getComputedStyle(oldBtn),d=getComputedStyle(btn);
-        return {font:a.fontFamily===b.fontFamily&&c.fontFamily===d.fontFamily,border:c.borderTopWidth===d.borderTopWidth,radius:c.borderRadius===d.borderRadius,overflow:document.documentElement.scrollWidth>innerWidth};
+        return {font:a.fontFamily===b.fontFamily&&c.fontFamily===d.fontFamily,border:c.borderTopWidth===d.borderTopWidth,radius:c.borderRadius===d.borderRadius,overflow:document.documentElement.scrollWidth>innerWidth,width:innerWidth,scrollWidth:document.documentElement.scrollWidth,offenders:[...document.querySelectorAll("body *")].filter(e=>{const r=e.getBoundingClientRect();return r.width&&r.right>innerWidth+1;}).slice(0,20).map(e=>({tag:e.tagName,id:e.id,class:e.className.toString(),right:e.getBoundingClientRect().right}))};
       });
-      assert.ok(styles.font&&styles.border&&styles.radius);assert.equal(styles.overflow,false);
       await page.locator('#install').screenshot({path:'screenshots/install-'+viewport.width+'-'+theme+'.png',animations:'disabled'});
+      console.log('Layout',viewport.width,theme,JSON.stringify(styles));
+      assert.ok(styles.font&&styles.border&&styles.radius);assert.equal(styles.overflow,false,JSON.stringify(styles.offenders));
     }
     await page.locator('[data-board="GAT562_30S_Mesh_Kit"]').click();
     await page.locator('[data-mode="usb"]').click();
